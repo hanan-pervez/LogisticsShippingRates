@@ -1,19 +1,14 @@
-Please consider the below factors while contributing
+# Simple Interest Calculator
 
-Code Style:
-Maintain a consistent code style for readability.
+A Bash script (`simple-interest.sh`) that calculates simple interest from user input.
 
-Documentation:
-Ensure well-documented code for effective collaboration.
+## Inputs
+- Principal amount (P)
+- Rate of interest per year (R)
+- Time period in years (T)
 
-Testing:
-Thoroughly test your changes before submitting a pull request.
+## Formula
+Simple Interest = (P × R × T) / 100
 
-Issue Tracker:
-Check the Issue Tracker for tasks.
-
-Code Review:
-All contributions undergo a code review process.
-
-Licensing:
-Contributions are licensed.
+## Usage
+bash simple-interest.sh
